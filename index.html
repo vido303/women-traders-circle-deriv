@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to create a Deriv account | Women Traders Circle</title>
+<meta name="description" content="Watch the video and follow the steps to open your Deriv account with Women Traders Circle.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Figtree:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--plum:#1d0626;--magenta:#a3127a;--gold:#f0bd46;--pearl:#fdf7fc;--mist:#e6d3e8;--line:rgba(255,255,255,.14)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Figtree,system-ui,sans-serif;background:var(--plum);color:var(--pearl);line-height:1.6;overflow-x:hidden}
+canvas{position:fixed;inset:0;width:100%;height:100%;z-index:-1}
+.wrap{width:min(1080px,100% - 36px);margin:0 auto}
+h1,.lead{text-shadow:0 2px 18px rgba(20,2,28,.95),0 0 6px rgba(20,2,28,.8)}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08}
+h1{font-size:clamp(2.5rem,7.5vw,4.6rem)}
+h2{font-size:clamp(1.9rem,4.5vw,2.7rem);margin-bottom:18px}
+p{max-width:60ch}
+.hero{display:grid;gap:28px;justify-items:center;text-align:center;padding:36px 0 56px;perspective:1000px}
+.coin{width:min(300px,76vw);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 28%,#fff,#f6e6f4 62%,#e3bfdc);border:6px solid var(--gold);box-shadow:0 0 0 10px rgba(240,189,70,.18),0 36px 60px rgba(0,0,0,.55),inset 0 -10px 24px rgba(120,20,110,.18);transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s ease-out}
+.coin img{width:84%;height:auto}
+.lead{font-size:1.13rem;color:var(--mist);margin:16px auto 26px}
+.actions{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.btn{display:inline-block;padding:17px 34px;border-radius:999px;font-weight:800;font-size:1.1rem;text-decoration:none;color:var(--pearl);border:2px solid var(--line)}
+.signup{background:linear-gradient(180deg,#ffd978,#e5a827);color:#2a0a16;border-color:#ffe3a0;box-shadow:0 6px 0 #8a5c0c,0 18px 34px rgba(240,189,70,.32);transition:transform .12s,box-shadow .12s}
+.signup:hover{transform:translateY(-2px);box-shadow:0 8px 0 #8a5c0c,0 22px 40px rgba(240,189,70,.42)}
+.signup:active{transform:translateY(5px);box-shadow:0 1px 0 #8a5c0c}
+a:focus-visible,button:focus-visible,video:focus-visible{outline:3px solid #fff;outline-offset:4px}
+@media(min-width:860px){.hero{grid-template-columns:1.25fr .75fr;text-align:left;align-items:center;min-height:88vh}.lead{margin-left:0}.actions{justify-content:flex-start}.coin{order:2;width:340px}}
+section{padding:36px 0;scroll-margin-top:12px}
+.panel{background:rgba(22,3,30,.82);border:1px solid var(--line);border-radius:24px;padding:clamp(18px,4vw,36px);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+video{width:100%;height:auto;aspect-ratio:1600/760;display:block;background:#000;border-radius:14px}
+.chapters{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chapters button{font:500 .95rem Figtree,system-ui,sans-serif;color:var(--pearl);background:rgba(255,255,255,.07);border:1px solid var(--line);border-radius:10px;padding:9px 13px;cursor:pointer}
+.chapters button b{color:var(--gold);margin-right:8px;font-variant-numeric:tabular-nums}
+.chapters button[aria-current=true]{background:var(--magenta)}
+ol{list-style:none;counter-reset:s}
+ol li{counter-increment:s;position:relative;padding:0 0 26px 62px}
+ol li::before{content:counter(s);position:absolute;left:0;top:0;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font:400 1.3rem "DM Serif Display",Georgia,serif;background:var(--gold);color:#2a0a16}
+ol li:not(:last-child)::after{content:"";position:absolute;left:20px;top:48px;bottom:6px;width:2px;background:var(--line)}
+h3{font-size:1.15rem;margin-bottom:2px}
+li p{color:var(--mist)}
+.end{text-align:center;padding:44px 0}
+.end p{margin:0 auto 24px;color:var(--mist)}
+footer{background:rgba(14,2,20,.92);padding:30px 0 120px;font-size:.9rem;color:var(--mist)}
+footer p{margin-bottom:12px;max-width:80ch}
+.sticky{position:fixed;left:16px;right:16px;bottom:14px;text-align:center;z-index:5;transition:opacity .2s}
+.sticky.off{opacity:0;visibility:hidden}
+@media(min-width:860px){.sticky{display:none}footer{padding-bottom:30px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.coin,.signup{transition:none}}
+</style>
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<main class="wrap">
+  <header class="hero">
+    <div class="coin" id="coin"><img src="logo.png" alt="Women Traders Circle: Learn, Trade, Grow, Earn in Dollars"></div>
+    <div>
+      <h1>Create your Deriv account, step by step</h1>
+      <p class="lead">Watch the tutorial, follow along on your phone, and open your account with Women Traders Circle.</p>
+      <div class="actions">
+        <a class="btn signup" data-signup href="https://t.deriv.link?t=LGVWKPBXFGAL" target="_blank" rel="noopener sponsored">Click to sign up</a>
+        <a class="btn" href="#tutorial">Watch the tutorial</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="tutorial">
+    <div class="panel">
+      <h2>Watch the tutorial</h2>
+      <video id="v" controls playsinline preload="metadata" poster="poster.jpg" src="tutorial.mp4"></video>
+      <p style="margin-top:14px;color:var(--mist)">The video uses Uganda as its example. Choose your own country, for example Nigeria. Sign up with the button on this page.</p>
+      <div class="chapters" id="chapters"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="panel">
+      <h2>Follow these steps</h2>
+      <p style="margin-bottom:26px;color:var(--mist)">Have your email, phone number and home address ready. You must be 18 or older.</p>
+      <ol>
+        <li><h3>Open the sign-up page</h3><p>Tap "Click to sign up", choose your country, then press Sign up.</p></li>
+        <li><h3>Choose how to register</h3><p>Use your email or phone number, or continue with Google, Facebook or Apple.</p></li>
+        <li><h3>Verify your email</h3><p>Enter the 6-digit code Deriv sends you. Check your spam folder if you can't find it.</p></li>
+        <li><h3>Create a strong password</h3><p>Use at least 8 characters. Never share your password or codes with anyone, including us.</p></li>
+        <li><h3>Complete your profile</h3><p>Choose "Try real trading" and fill in your name, date of birth, phone number and address exactly as on your ID. To practise first, choose "Try demo trading".</p></li>
+        <li><h3>Add an MT5 account</h3><p>Open CFDs, pick Standard, then set an MT5 password of 8 to 16 characters with capital and small letters, a number and a symbol.</p></li>
+        <li><h3>Verify your identity</h3><p>When Deriv asks, upload your ID and proof of address.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <div class="end" id="end">
+    <h2>Ready to open your account?</h2>
+    <p>Practise on a demo account before you put in real money.</p>
+    <a class="btn signup" data-signup href="https://t.deriv.link?t=LGVWKPBXFGAL" target="_blank" rel="noopener sponsored">Click to sign up</a>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <p><strong>Risk warning:</strong> Trading is high risk. You can lose all the money you put in. Profits and earnings are not guaranteed. Only trade money you can afford to lose.</p>
+    <p>Women Traders Circle may earn a commission when you sign up through the link on this page. This is an independent guide and is not Deriv's website. Deriv and its logo belong to their owners.</p>
+  </div>
+</footer>
+<a class="btn signup sticky off" id="sticky" data-signup href="https://t.deriv.link?t=LGVWKPBXFGAL" target="_blank" rel="noopener sponsored">Click to sign up</a>
+
+<script>
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* chapters */
+const v = document.getElementById('v');
+const marks = [[0,'Sign-up page'],[32,'Sign-up method'],[58,'Email code'],[76,'Password'],[116,'Personal details'],[154,'Phone number'],[174,'Address'],[210,'Account ready'],[250,'Pick MT5 account'],[308,'MT5 password'],[356,'Deposits'],[440,'Login details']];
+const box = document.getElementById('chapters');
+const btns = marks.map(([t,n]) => {
+  const b = document.createElement('button');
+  b.type = 'button';
+  b.innerHTML = `<b>${Math.floor(t/60)}:${String(t%60).padStart(2,'0')}</b>${n}`;
+  b.onclick = () => {
+    const go = () => { v.currentTime = t; v.play().catch(()=>{}); };
+    if (v.readyState) go(); else { v.addEventListener('loadedmetadata', go, {once:true}); v.load(); }
+    v.scrollIntoView({block:'center'});
+  };
+  box.append(b); return b;
+});
+v.addEventListener('timeupdate', () => {
+  const i = marks.findLastIndex(m => m[0] <= v.currentTime);
+  btns.forEach((b,k) => b.setAttribute('aria-current', k === i));
+});
+
+/* sticky button: only when the other sign-up buttons are off screen */
+const seen = new Set();
+const io = new IntersectionObserver(es => {
+  es.forEach(e => e.isIntersecting ? seen.add(e.target) : seen.delete(e.target));
+  document.getElementById('sticky').classList.toggle('off', seen.size > 0);
+});
+document.querySelectorAll('[data-signup]:not(#sticky)').forEach(a => io.observe(a));
+
+/* logo tilt */
+const coin = document.getElementById('coin');
+let px = 0, py = 0;
+addEventListener('pointermove', e => { px = e.clientX/innerWidth - .5; py = e.clientY/innerHeight - .5; });
+
+/* 3D candlestick floor that shifts through the logo colours */
+const c = document.getElementById('bg'), g = c.getContext('2d');
+const themes = [ /* sky top, horizon, up candle, down candle */
+  [[22,3,34],[104,18,110],[240,189,70],[224,36,130]],
+  [[40,3,38],[165,18,112],[255,214,120],[120,40,170]],
+  [[6,18,30],[14,100,84],[35,196,122],[224,36,94]],
+  [[24,8,20],[128,78,20],[255,206,90],[163,18,122]]
+];
+const mix = (a,b,k) => a.map((x,i) => x + (b[i]-x)*k);
+const rgb = (a,m=1,o=1) => `rgba(${a.map(x=>Math.min(255,x*m)|0)},${o})`;
+const rnd = i => { const x = Math.sin(i*91.7)*43758.5; return x - Math.floor(x); };
+let W, H, F;
+function size(){
+  const d = Math.min(devicePixelRatio||1, 1.5);
+  W = innerWidth; H = innerHeight; c.width = W*d; c.height = H*d; g.setTransform(d,0,0,d,0,0);
+  F = Math.max(W,H)*.62;
+}
+function quad(p,fill){ g.fillStyle = fill; g.beginPath(); p.forEach((q,i)=> i ? g.lineTo(...q) : g.moveTo(...q)); g.fill(); }
+function draw(ms){
+  const t = ms/1000, s = t/7, n = Math.floor(s), k = Math.min(1,Math.max(0,(s-n-.55)/.45));
+  const A = themes[n%4], B = themes[(n+1)%4], col = A.map((x,i)=>mix(x,B[i],k));
+  const hz = H*.3, grd = g.createLinearGradient(0,0,0,H);
+  grd.addColorStop(0,rgb(col[0])); grd.addColorStop(.36,rgb(col[1])); grd.addColorStop(1,rgb(col[0],.6));
+  g.fillStyle = grd; g.fillRect(0,0,W,H);
+  const cam = px*1.6, P = (x,y,z) => [W/2 + (x-cam)*F/z, hz + (3.4-y)*F/z];
+  const gap = 1.7, scroll = still ? 0 : t*.55, first = Math.floor(scroll/gap);
+  for (let r = 16; r >= 0; r--){
+    const id = first + r, z = 3 + id*gap - scroll, fade = Math.max(0,Math.min(1,(28-z)/14, (z-2)/1.2));
+    const cols = [...Array(15).keys()].map(i=>i-7).sort((a,b)=>Math.abs(b*1.25-cam)-Math.abs(a*1.25-cam));
+    for (const i of cols){
+      const seed = id*31 + i, x = i*1.25, up = rnd(seed+5) > .42, base = rnd(seed)*.25;
+      const h = .18 + rnd(seed+2)*.55 + Math.abs(i)*.13 + (still ? 0 : Math.sin(t*.9+seed)*.07);
+      const hue = up ? col[2] : col[3], w = .24, d = .34, y0 = base, y1 = base+h, al = fade*.6;
+      g.strokeStyle = rgb(hue,1,al); g.lineWidth = Math.max(1,F/z*.018);
+      g.beginPath(); g.moveTo(...P(x,y0-.22,z)); g.lineTo(...P(x,y1+.26,z)); g.stroke();
+      const sx = x < cam ? x+w : x-w;
+      quad([P(sx,y0,z),P(sx,y0,z+d),P(sx,y1,z+d),P(sx,y1,z)], rgb(hue,.45,al));
+      quad([P(x-w,y1,z),P(x+w,y1,z),P(x+w,y1,z+d),P(x-w,y1,z+d)], rgb(hue,1.25,al));
+      quad([P(x-w,y0,z),P(x+w,y0,z),P(x+w,y1,z),P(x-w,y1,z)], rgb(hue,.8,al));
+    }
+  }
+  if (!still){
+    coin.style.setProperty('--ry', (px*24 + Math.sin(t*.8)*9).toFixed(2)+'deg');
+    coin.style.setProperty('--rx', (-py*14 + Math.cos(t*.6)*4).toFixed(2)+'deg');
+    requestAnimationFrame(draw);
+  }
+}
+size(); addEventListener('resize', () => { size(); if (still) draw(0); });
+requestAnimationFrame(draw);
+</script>
+</body>
+</html>
